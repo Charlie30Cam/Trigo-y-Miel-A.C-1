@@ -1,0 +1,15 @@
+<svg width="350" height="140" viewBox="0 0 350 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Trigo y Miel dorado">
+  <defs>
+    <linearGradient id="gold" x1="0" x2="1">
+      <stop offset="0%" stop-color="#b8860b"/>
+      <stop offset="50%" stop-color="#f4d35e"/>
+      <stop offset="100%" stop-color="#a87908"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="175" cy="70" rx="150" ry="42" fill="none" stroke="url(#gold)" stroke-width="4"/>
+  <path d="M35 95 C90 55, 120 55, 165 72" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M315 95 C260 55, 230 55, 185 72" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M170 55 C170 40, 185 35, 190 50 C195 67, 185 80, 175 84 C165 80, 155 67, 160 50 C165 35, 180 40, 180 55" fill="url(#gold)"/>
+  <text x="175" y="28" text-anchor="middle" fill="url(#gold)" font-size="22" font-family="Inter, Arial" font-weight="700">TRIGO Y MIEL</text>
+  <text x="175" y="122" text-anchor="middle" fill="url(#gold)" font-size="18" font-family="Inter, Arial" font-weight="600">A.C</text>
+</svg>
